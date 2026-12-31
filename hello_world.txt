@@ -1,1 +1,3 @@
-Hello Guys this is Manash Sharma, learning Git.
+Hello Fellas,
+This is Manash Sharma who is trying to learn Web Devlopmend and as of today I am starting the HTML, CSS part.
+And before I forget, Happy New year to all. :)
